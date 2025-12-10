@@ -1,5 +1,6 @@
 import java.util.ArrayList;
 
+/// Defines all the actions the user can perform
 class AvailableActions {
 
   public static <T extends Person> ArrayList<UserAction<T>> getPersonActions() {

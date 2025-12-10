@@ -3,6 +3,7 @@ import java.util.function.Consumer;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
+/// Transforms user actions. Gives null if the user is done.
 class UserActionTransformer<T>
   implements InputUtils.InputTransformer<Consumer<T>> {
 
@@ -59,6 +60,7 @@ class Main {
         firstPerson.firstName
       );
 
+      // While the user keeps putting in actions, run them.
       while (
         (action = inputUtils.getUserInput(
             String.format("> ", firstPerson.firstName),
@@ -66,6 +68,7 @@ class Main {
           )) !=
         null
       ) {
+        // Java way of "calling" the Consumer
         action.accept(firstPerson);
       }
     } finally {

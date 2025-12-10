@@ -1,5 +1,7 @@
 import java.util.function.Consumer;
 
+/// An action that can be run by the user when the user inputs a command
+/// matching commandMatcher.
 public class UserAction<T> {
 
   final String commandMatcher;

@@ -1,3 +1,5 @@
+/// Contains wrapper methods to format various person details and print them to
+/// STDOUT
 public class PersonDisplay {
 
   private static <T> void displayAttr(Person person, T attr, String attrName) {

@@ -1,3 +1,4 @@
+/// A class representing a college student
 class Student extends Person {
 
   private String major;

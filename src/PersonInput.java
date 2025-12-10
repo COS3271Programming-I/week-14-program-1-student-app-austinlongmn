@@ -1,3 +1,4 @@
+/// Parses a male or female gender from the user
 class GenderInputTransformer implements InputUtils.InputTransformer<Gender> {
 
   @Override
@@ -15,6 +16,7 @@ class GenderInputTransformer implements InputUtils.InputTransformer<Gender> {
   }
 }
 
+/// Parses an email from the user
 class EmailTransformer implements InputUtils.InputTransformer<String> {
 
   @Override
@@ -29,6 +31,7 @@ class EmailTransformer implements InputUtils.InputTransformer<String> {
   }
 }
 
+/// Contains helper functions to allow the user to modify a person
 class PersonInput {
 
   private static InputUtils inputUtils;
